@@ -1,0 +1,16 @@
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/deps/crc-af123edb850c0a90.d: /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/lib.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc16.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc32.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc64.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/util.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc16_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc32_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc64_constants.rs
+
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/deps/libcrc-af123edb850c0a90.rlib: /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/lib.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc16.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc32.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc64.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/util.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc16_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc32_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc64_constants.rs
+
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/deps/libcrc-af123edb850c0a90.rmeta: /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/lib.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc16.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc32.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc64.rs /home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/util.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc16_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc32_constants.rs /home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc64_constants.rs
+
+/home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/lib.rs:
+/home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc16.rs:
+/home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc32.rs:
+/home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/crc64.rs:
+/home/vox/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-1.8.1/src/util.rs:
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc16_constants.rs:
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc32_constants.rs:
+/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out/crc64_constants.rs:
+
+# env-dep:OUT_DIR=/home/vox/Desktop/Projects/PNGMe/pngme/target/debug/build/crc-e8872f0fd8f23084/out
