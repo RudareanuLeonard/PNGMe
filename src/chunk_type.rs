@@ -165,6 +165,15 @@ impl ChunkType{
         }   
 
     }
+    pub fn new(bytes: [u8; 4]) -> Self {
+        ChunkType {
+            critical_ancillary_bit: bytes[0],
+            public_private_bit: bytes[1],
+            uppercase_bit: bytes[2],
+            safe_unsafe: bytes[3],
+        }
+    }
+
 }
 
 

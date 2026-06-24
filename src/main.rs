@@ -1,14 +1,18 @@
-#![allow(warnings)]
-
-// mod args;
+mod args;
+mod commands;
+mod png;
 mod chunk;
 mod chunk_type;
-// mod commands;
-// mod png;
 
-pub type Error = Box<dyn std::error::Error>;
-pub type Result<T> = std::result::Result<T, Error>;
 
-fn main() -> Result<()> {
-    todo!()
+use clap::StructOpt;
+use args::Cli;
+use commands::execute_command;
+
+fn main() {
+    let args = Cli::parse();
+    match execute_command(args.command) {
+        Ok(()) => println!("Worked successfully."),
+        Err(why) => println!("{}", why),
+    }
 }
